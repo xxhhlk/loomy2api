@@ -141,4 +141,4 @@ def chat(base_url, session, model, prompt):
 
 ## License
 
-MIT
+MITNC-1.0 — see [LICENSE](LICENSE).
